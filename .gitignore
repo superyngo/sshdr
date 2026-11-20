@@ -27,6 +27,10 @@ __pycache__/
 !/docs/debug/**
 !/docs/audit/
 !/docs/audit/**
+!/docs/memo/
+!/docs/memo/**
+!/docs/note/
+!/docs/note/**
 !/docs/tmp/
 !/docs/tmp/**
 /docs/tmp/*-scratch/

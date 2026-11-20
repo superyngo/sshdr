@@ -17,7 +17,7 @@ Profile: dev
 | [`docs/plan/BACKLOG.md`](docs/plan/BACKLOG.md) | The one living tracker of open work, pending verification, external blockers, and watched items | No — live state | Never frozen while anything is open |
 | [`docs/debug/`](docs/debug/README.md) | Handoff notes from investigations, with repro scripts | No — historical | Frozen once resolved; only `Status:` changes |
 | [`docs/audit/`](docs/audit/README.md) | Point-in-time sweeps for bugs, dead code, inconsistency, plus assessment / verification runs | No — historical | Frozen once findings are addressed; only `Status:` changes |
-| `docs/tmp/` | Scratch; `<agent>-scratch/` is gitignored | No | Archived to `tmp/archive/YYYY-MM.tar.gz` when stale |
+| `docs/tmp/` | Scratch; `<agent>-scratch/` is gitignored | No | Swept at each Upstream sync (sshdr cuts no releases): stale tracked files to `tmp/archive/YYYY-MM.tar.gz`, untracked ones to the OS trash |
 | `docs/next/`, `docs/preview/`, `docs/versions/` | Upstream herdr user documentation | Upstream-owned | Follows Upstream |
 
 ## Direction

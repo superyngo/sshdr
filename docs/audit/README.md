@@ -14,3 +14,8 @@ never rewritten. Current behavior lives in [`../reference/`](../reference/README
 | 2026-10-25 | [2026-10-25-b22-remote-desk-spike.md](2026-10-25-b22-remote-desk-spike.md) — B22 remote Terminal Window spike results: feasible; `MaxSessions`, disconnects, and timeouts left to B15 | Resolved (2026-10-25) |
 | 2026-10-24 | [2026-10-24-b13-desk-spike.md](2026-10-24-b13-desk-spike.md) — B13 Desktop spike results: macOS passed, Windows unverified (BACKLOG V2) | Resolved (2026-10-24) |
 | 2026-10-24 | [2026-10-24-desktop-env-assessment.md](2026-10-24-desktop-env-assessment.md) — TUI Desktop conversion assessment; decided by [ADR 0006](../adr/0006-tui-desktop-as-separate-client.md) | Resolved (2026-10-24) |
+| 2026-10-08 | [2026-10-08-fleet-ssh-reuse-assessment.md](2026-10-08-fleet-ssh-reuse-assessment.md) — Which herdr SSH-layer pieces **Fleet** can reuse; moved from `reference/server-client-remote.md` §4 on 2026-11-20 (BACKLOG B9) | Resolved (2026-10-08) |
+
+The spike scripts the B13 and B22 audits cite are committed on unmerged branches kept on `origin`:
+`spike/b13-desk` (`scripts/spike-b13/`) and `spike/b22-remote-desk` (`scripts/spike/`). Deleting
+those branches would leave both audits without their scripts.

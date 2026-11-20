@@ -11,8 +11,16 @@ Changes made in sshdr on top of herdr. Upstream herdr changes are in `CHANGELOG.
   `Resolved`, `In progress`, `Draft`); folder indexes list those values with English summaries;
   ADR index uses `Implemented (date)` / `Superseded by NNNN` with partial supersessions in a note;
   ADR 0010 lets working records and reference be written in Traditional Chinese.
+- docs: repo-docs wave B (backlog, agent file, scratch, reference): `BACKLOG.md` takes the
+  living-backlog columns (Opened, Verified, Closed by, Fallback, Why not now, Trigger, Re-read),
+  Done rows cite commit hashes, B3 cites the grep instead of stale counts, V2 points at
+  `platform::enable_virtual_terminal_input`; `reference/server-client-remote.md` §4 (Fleet reuse
+  assessment) moves to `audit/2026-10-08-fleet-ssh-reuse-assessment.md` and the file drops its
+  `bbb69a07` pin (symbols re-verified); ADR 0011 and `.gitignore` admit `docs/memo/` and
+  `docs/note/`; `AGENTS.md` overrides herdr's `.local/prd/` rule; `docs/tmp/` is swept at each
+  Upstream sync; plan and audit indexes note dead scratch citations and the spike branches.
 
-### 2026-10-26
+### 2026-10-27
 
 - feat: desk files copy between machines (Files F5c): paste or drop across Machines copies through
   tar with progress in the status bar; Esc cancels and leaves nothing behind.
@@ -21,6 +29,9 @@ Changes made in sshdr on top of herdr. Upstream herdr changes are in `CHANGELOG.
   work on a remote Machine as on Local.
 - feat: desk files browse remote machines (Files F5a): double click a remote Machine to browse
   its folders over ssh; Open in terminal works there; Windows Machines report not supported.
+
+### 2026-10-26
+
 - feat: desk files drag and drop (Files F3c): drag the selection onto a folder or another
   Files window to move it (Ctrl at the drop copies), or onto a pane to type its quoted paths.
 - feat: desk files clipboard, rename, new folder and trash (Files F3b): cut, copy, paste with

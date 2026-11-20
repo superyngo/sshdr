@@ -24,6 +24,10 @@ Resolve conflicts on `main`. Upstream-owned files (`CHANGELOG.md`, `docs/next/`,
 `docs/versions/`, root `README.md`) take the **Upstream** side unless sshdr deliberately changed
 them; sshdr changes go in `CHANGELOG.sshdr.md`.
 
+After each sync, sweep `docs/tmp/` (sshdr cuts no releases, so the sync is the sweep cadence):
+classify what is stale, promote anything worth citing first, report and wait for approval, then
+archive tracked files to `docs/tmp/archive/YYYY-MM.tar.gz` and move untracked ones to the OS trash.
+
 ## GitHub Actions
 
 Actions are turned off for `superyngo/sshdr` in repository settings (B4), so **Upstream**

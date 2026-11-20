@@ -12,6 +12,11 @@ sections below.
   and Release Channels; follow the External contributor guardrail for anything sent to
   `herdrdev/herdr`.
 - Open work lives in [`docs/plan/BACKLOG.md`](docs/plan/BACKLOG.md).
+- Specs, plans, and other working records go in `docs/spec/`, `docs/plan/`, `docs/debug/`, or
+  `docs/audit/` as `CONTEXT.md` describes — not `.local/prd/` (overrides herdr `## Docs`).
+- A choice still expected to change (for example how the **Desktop** maps herdr objects) is a
+  line in `docs/reference/` or a BACKLOG Watching row; write an ADR only once a persisted
+  format or contract locks it in.
 
 # herdr
 

@@ -1,6 +1,6 @@
 # Server/Client 分工與遠端連線
 
-本文件說明 herdr 目前的程序拓樸、**Server** 與 **Client** 的職責，以及三種遠端用法。內容依據 `main` @ `bbb69a07`（與 Upstream 相同）。使用者面的說明在 `docs/next/website/src/content/docs/` 的 `how-to-work.mdx`、`persistence-remote.mdx`、`connecting-machines.mdx`；本文件補上程式碼層的對照。
+本文件說明 herdr 目前的程序拓樸、**Server** 與 **Client** 的職責，以及三種遠端用法。使用者面的說明在 `docs/next/website/src/content/docs/` 的 `how-to-work.mdx`、`persistence-remote.mdx`、`connecting-machines.mdx`；本文件補上程式碼層的對照。
 程式碼位置以 `file::symbol` 標示。
 
 ## 1. 本地模式：三種程序、兩個 socket
@@ -93,18 +93,3 @@ Server 和 client 都在遠端機器上執行，本地只是一個 SSH 終端。
 
 - SSH agent 轉發：server 在 `<api socket>.agent` 維護一個穩定的 symlink，所有 pane 的 `SSH_AUTH_SOCK` 都指向它。重連後 client 會重新註冊，server 再把 symlink 指到新的轉發 socket（`platform/ssh_agent.rs`、`remote/ssh_agent.rs`）。
 - Direct terminal attach（`herdr terminal attach`、`herdr agent attach`、`terminal session observe/control`）會把單一 pane 以 ANSI 串流到目前的終端，不經過 chrome。
-
-## 4. 對 sshdr Fleet 的意涵
-
-依 [ADR 0004](../adr/0004-fleet-registered-machines-with-connect-time-tiers.md)，**Host** 一律經 `machine add` 登錄，連線時判定 **Tier**。**Server Tier** 主機適用 §3 的全部機制；**Fleet Operation** 在所有 Tier 都只走一套 SSH 實作，可以重用下表的 SSH 層：
-
-| 可重用 | 位置 |
-|---|---|
-| Managed SSH config、ControlMaster 共用、keepalive | `remote/attach.rs::write_managed_ssh_config`、`apply_managed_ssh_options`；`platform::shared_ssh_control_path` |
-| SSH 子程序執行、逾時、錯誤分類（auth、host key） | `remote/attach.rs::RemoteSsh`、`wait_with_output_timeout`；`remote.rs::is_remote_auth_error`、`is_remote_host_key_error` |
-| 遠端 OS/arch 偵測 | `remote/attach.rs::detect_remote_platform` |
-| Profile catalog 的原子寫入、label/id 解析 | `client/endpoint/catalog.rs`、`cli/target.rs::resolve_machine` |
-
-只適用於已安裝 herdr 的機器（不能用在 Host）：`remote-client-bridge`、`remote-api-bridge`、server 生命週期與 handoff、endpoint 握手、pane surface、`server.ssh_agent.register`。
-
-Fleet 的執行邏輯放在哪裡仍是開放決策，記錄在 [`../plan/BACKLOG.md`](../plan/BACKLOG.md) B9。

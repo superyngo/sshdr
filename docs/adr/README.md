@@ -16,7 +16,8 @@ Current behavior lives in [`../reference/`](../reference/README.md).
 | [0008](0008-desktop-windows-are-workspaces.md) | Desktop Tasks are Machines and Terminal Windows are workspaces with a tab strip; the shown tab follows `tab focus` | Implemented (2026-10-25) |
 | [0009](0009-files-is-one-app-task.md) | Files is one App whose windows share one Task; view and sort are Client state in `desk.json` | Implemented (2026-10-26) |
 | [0010](0010-working-records-may-be-in-traditional-chinese.md) | Working records and reference may be written in Traditional Chinese; glossary, `CONTEXT.md`, and folder indexes stay English | Implemented (2026-11-20) |
+| [0011](0011-gitignore-admits-memo-and-note.md) | `.gitignore` also whitelists `docs/memo/` and `docs/note/` under Upstream's `/docs/*` rule | Implemented (2026-11-20) |
 
-Partial supersessions: 0006 §2, §4 superseded by 0007; 0007 §1, §2, §4 superseded by 0008; 0008 §1 superseded by 0009.
+Partial supersessions: 0002 §4 superseded by 0011; 0006 §2, §4 superseded by 0007; 0007 §1, §2, §4 superseded by 0008; 0008 §1 superseded by 0009.
 
 Not built: 0004 §3 (one SSH implementation of Fleet Operations) and §5 (Fleet data file), deferred by 0006 (BACKLOG Watching B1, B10).

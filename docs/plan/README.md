@@ -20,3 +20,8 @@ None.
 | 2026-10-25 | [2026-10-25-b22-remote-desk-spike.md](2026-10-25-b22-remote-desk-spike.md) — B22 remote Terminal Window spike; results in [audit](../audit/2026-10-25-b22-remote-desk-spike.md); owner approved decision 1 and chose A for decision 2 on 2026-10-25 | Shipped (2026-10-25) |
 | 2026-10-25 | [2026-10-25-b14-desk-shell.md](2026-10-25-b14-desk-shell.md) — B14 Desktop shell; branch `b14-desk-shell` | Shipped (2026-10-25) |
 | 2026-10-24 | [2026-10-24-b13-desk-spike.md](2026-10-24-b13-desk-spike.md) — B13 Desktop spike; results in [audit](../audit/2026-10-24-b13-desk-spike.md) | Shipped (2026-10-24) |
+
+Dead scratch citations: the B15 plan cites `docs/tmp/claude-scratch/b15/` and the B23/B21/B11
+plan cites `…/b21/` and `…/b23/`. Those gitignored directories no longer exist on this machine
+(checked 2026-11-20; the `/var/tmp/desk-b15/main-wt` worktree they likely lived in is gone); the
+plans' own result sections are the only record of those runs.
