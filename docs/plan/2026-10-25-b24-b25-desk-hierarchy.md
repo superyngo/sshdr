@@ -1,6 +1,5 @@
 # B24、B25：刪除桌面 Machines 圖示；Window = workspace、Task = Machine
-
-Status: Landed（owner 2026-10-25，見 §6、§7）
+Status: Shipped (2026-10-25)
 Amends（核准後）：ADR 0007 決定 1、2、4，新 ADR 0008。
 
 ## 1. 需求（owner 2026-10-25）

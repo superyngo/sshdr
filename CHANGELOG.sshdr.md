@@ -4,6 +4,14 @@ Changes made in sshdr on top of herdr. Upstream herdr changes are in `CHANGELOG.
 
 ## [Unreleased]
 
+### 2026-11-20
+
+- docs: align with repo-docs rules (profile, status lines, indexes): `Profile: dev` in
+  `CONTEXT.md`; every spec, plan, and audit carries an exact `Status:` on line 2 (`Shipped`,
+  `Resolved`, `In progress`, `Draft`); folder indexes list those values with English summaries;
+  ADR index uses `Implemented (date)` / `Superseded by NNNN` with partial supersessions in a note;
+  ADR 0010 lets working records and reference be written in Traditional Chinese.
+
 ### 2026-10-26
 
 - feat: desk files copy between machines (Files F5c): paste or drop across Machines copies through

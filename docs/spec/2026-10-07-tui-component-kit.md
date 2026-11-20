@@ -1,5 +1,5 @@
 # TUI Component Kit 需求
-Status: Draft — 需求仍在雕琢，尚未核准
+Status: Draft
 Date: 2026-10-07
 Source: [`../audit/2026-10-07-tui-components.md`](../audit/2026-10-07-tui-components.md)；Backlog B8
 

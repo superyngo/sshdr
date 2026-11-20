@@ -5,10 +5,8 @@ never rewritten. Current behavior lives in [`../reference/`](../reference/README
 
 ## In progress
 
-| Date | Document | Status |
-|---|---|---|
-| 2026-10-07 | [TUI Component Kit 需求](2026-10-07-tui-component-kit.md) | Draft — 雕琢中 |
-| 2026-10-25 | [Desk Files](2026-10-25-desk-files.md) | Approved; F1 landed, F2–F5 open |
+- [2026-10-07-tui-component-kit.md](2026-10-07-tui-component-kit.md) — `Draft` — TUI component kit requirements; rescoped by ADR 0006 (BACKLOG B8)
+- [2026-10-25-desk-files.md](2026-10-25-desk-files.md) — `In progress` — Desk Files; approved 2026-10-25; F1–F3 and F5 landed (BACKLOG B16, B17), F4 open
 
 ## Landed
 

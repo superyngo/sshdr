@@ -1,5 +1,5 @@
 # B22 遠端 Terminal Window 技術驗證（spike）結果
-Status: Landed
+Status: Resolved (2026-10-25)
 Date: 2026-10-25
 Source: [計畫](../plan/2026-10-25-b22-remote-desk-spike.md)；[ADR 0007](../adr/0007-desktop-tasks-are-workspaces.md)；[ADR 0004](../adr/0004-fleet-registered-machines-with-connect-time-tiers.md)
 Code: branch `spike/b22-remote-desk` @ `c006f99d`（不併入 `main`）

@@ -1,5 +1,5 @@
 # TUI 元件清點與模組化評估
-Status: Draft — 等待決策（見 §7）
+Status: Draft
 Date: 2026-10-07
 Base: `main` @ `bbb69a07`（TUI 程式碼與 Upstream `master` 相同，fork 尚未分歧）
 

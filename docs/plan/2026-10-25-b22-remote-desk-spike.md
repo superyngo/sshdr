@@ -1,5 +1,5 @@
 # B22 遠端 Terminal Window 技術驗證（spike）計畫
-Status: Landed — 結果見 [B22 spike 結果](../audit/2026-10-25-b22-remote-desk-spike.md)；owner 2026-10-25 核准決策 1 可以、決策 2 選 A
+Status: Shipped (2026-10-25)
 Date: 2026-10-25
 Source: [ADR 0007](../adr/0007-desktop-tasks-are-workspaces.md)（決策 3）；[ADR 0004](../adr/0004-fleet-registered-machines-with-connect-time-tiers.md)；[B14 計畫](2026-10-25-b14-desk-shell.md)；Backlog B22
 

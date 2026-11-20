@@ -5,14 +5,12 @@ never rewritten. Current behavior lives in [`../reference/`](../reference/README
 
 ## In progress
 
-| Date | Document | Status |
-|---|---|---|
-| 2026-10-07 | [TUI 元件清點與模組化評估](2026-10-07-tui-components.md) | Draft — 等待決策 |
+- [2026-10-07-tui-components.md](2026-10-07-tui-components.md) — `Draft` — TUI component inventory and modularization assessment; awaiting a decision (§7)
 
 ## Landed
 
 | Date | Document | Status |
 |---|---|---|
-| 2026-10-25 | [B22 遠端 Terminal Window 技術驗證結果](2026-10-25-b22-remote-desk-spike.md) | Landed — 可行；MaxSessions、斷線、逾時待 B15 處理 |
-| 2026-10-24 | [B13 桌面技術驗證結果](2026-10-24-b13-desk-spike.md) | Landed — macOS 通過，Windows 未驗證 |
-| 2026-10-24 | [TUI 桌面環境改造：綜合評估](2026-10-24-desktop-env-assessment.md) | Decided — ADR 0006 |
+| 2026-10-25 | [2026-10-25-b22-remote-desk-spike.md](2026-10-25-b22-remote-desk-spike.md) — B22 remote Terminal Window spike results: feasible; `MaxSessions`, disconnects, and timeouts left to B15 | Resolved (2026-10-25) |
+| 2026-10-24 | [2026-10-24-b13-desk-spike.md](2026-10-24-b13-desk-spike.md) — B13 Desktop spike results: macOS passed, Windows unverified (BACKLOG V2) | Resolved (2026-10-24) |
+| 2026-10-24 | [2026-10-24-desktop-env-assessment.md](2026-10-24-desktop-env-assessment.md) — TUI Desktop conversion assessment; decided by [ADR 0006](../adr/0006-tui-desktop-as-separate-client.md) | Resolved (2026-10-24) |

@@ -1,6 +1,5 @@
 # B12：herdr Client 區分 Attention 與 SSH Tier
-
-Status: Landed（owner 2026-10-25：三項都選 A）
+Status: Shipped (2026-10-25)
 Backlog: B12（P1, M）。依據：ADR 0004 決定 2、4。
 
 ## 1. 現況

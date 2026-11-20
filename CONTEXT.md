@@ -6,6 +6,8 @@ Entry point for all sshdr documentation. sshdr is a fork of herdr (see
 stay where Upstream put them ([ADR 0002](docs/adr/0002-docs-layout-coexists-with-upstream.md)).
 sshdr changes are recorded in [`CHANGELOG.sshdr.md`](CHANGELOG.sshdr.md).
 
+Profile: dev
+
 | Folder | Holds | Canonical? | Lifecycle |
 |---|---|---|---|
 | [`docs/reference/`](docs/reference/README.md) | Current behavior: glossary, per-subsystem contracts | Yes — the only source of truth | Kept in sync with the code |

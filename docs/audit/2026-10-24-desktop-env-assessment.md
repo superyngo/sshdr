@@ -1,5 +1,5 @@
 # TUI 桌面環境改造：綜合評估（草稿）
-Status: Decided — 見 [ADR 0006](../adr/0006-tui-desktop-as-separate-client.md)
+Status: Resolved (2026-10-24)
 Date: 2026-10-24
 Base: `main` @ `4027277f`；Upstream `master` 最後同步 2026-10-24
 

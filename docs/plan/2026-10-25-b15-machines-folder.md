@@ -1,5 +1,5 @@
 # B15 Machines Folder 計畫
-Status: Landed（owner 2026-10-25：三項都選 A）
+Status: Shipped (2026-10-25)
 Date: 2026-10-25
 Source: Backlog B15；[ADR 0004](../adr/0004-fleet-registered-machines-with-connect-time-tiers.md)；[ADR 0007](../adr/0007-desktop-tasks-are-workspaces.md)；[B22 結果](../audit/2026-10-25-b22-remote-desk-spike.md) §5
 

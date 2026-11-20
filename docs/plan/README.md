@@ -13,10 +13,10 @@ None.
 
 | Date | Document | Status |
 |---|---|---|
-| 2026-10-25 | [B24、B25 Desktop 階層調整](2026-10-25-b24-b25-desk-hierarchy.md) | Landed |
-| 2026-10-25 | [B12 Client 區分 Attention 與 SSH Tier](2026-10-25-b12-client-ssh-tier.md) | Landed |
-| 2026-10-25 | [B23、B21、B11 Desktop 後續計畫](2026-10-25-b23-b21-b11-desk-followups.md) | Landed |
-| 2026-10-25 | [B15 Machines Folder 計畫](2026-10-25-b15-machines-folder.md) | Landed |
-| 2026-10-25 | [B22 遠端 Terminal Window 技術驗證計畫](2026-10-25-b22-remote-desk-spike.md) | Landed |
-| 2026-10-25 | [B14 桌面外殼計畫](2026-10-25-b14-desk-shell.md) | Landed |
-| 2026-10-24 | [B13 桌面技術驗證計畫](2026-10-24-b13-desk-spike.md) | Landed |
+| 2026-10-25 | [2026-10-25-b24-b25-desk-hierarchy.md](2026-10-25-b24-b25-desk-hierarchy.md) — B24, B25: drop the Machines desktop icon; Window = workspace, Task = Machine; owner approved 2026-10-25 (§6, §7) | Shipped (2026-10-25) |
+| 2026-10-25 | [2026-10-25-b12-client-ssh-tier.md](2026-10-25-b12-client-ssh-tier.md) — B12: herdr Client separates Attention from SSH Tier; owner chose A on all three decisions 2026-10-25 | Shipped (2026-10-25) |
+| 2026-10-25 | [2026-10-25-b23-b21-b11-desk-followups.md](2026-10-25-b23-b21-b11-desk-followups.md) — B23, B21, B11 Desktop follow-ups; owner chose A on all four decisions 2026-10-25; B11 decision 4 became a hint only (§7) | Shipped (2026-10-25) |
+| 2026-10-25 | [2026-10-25-b15-machines-folder.md](2026-10-25-b15-machines-folder.md) — B15 Machines Folder; owner chose A on all three decisions 2026-10-25 | Shipped (2026-10-25) |
+| 2026-10-25 | [2026-10-25-b22-remote-desk-spike.md](2026-10-25-b22-remote-desk-spike.md) — B22 remote Terminal Window spike; results in [audit](../audit/2026-10-25-b22-remote-desk-spike.md); owner approved decision 1 and chose A for decision 2 on 2026-10-25 | Shipped (2026-10-25) |
+| 2026-10-25 | [2026-10-25-b14-desk-shell.md](2026-10-25-b14-desk-shell.md) — B14 Desktop shell; branch `b14-desk-shell` | Shipped (2026-10-25) |
+| 2026-10-24 | [2026-10-24-b13-desk-spike.md](2026-10-24-b13-desk-spike.md) — B13 Desktop spike; results in [audit](../audit/2026-10-24-b13-desk-spike.md) | Shipped (2026-10-24) |
