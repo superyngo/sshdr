@@ -1,4 +1,4 @@
-<!-- repo-guides template instructions v6 @4.0.0 -->
+<!-- repo-guides template instructions v6 @4.1.0 -->
 # AGENTS — sshdr
 
 Start at [CONTEXT.md](CONTEXT.md). Guide: repo-guides 4.0.0, Profile: dev.
@@ -28,6 +28,7 @@ User-level instructions win a contradiction with this file, except for `conduct.
 - `main` is the Mainline and default branch; `master` only mirrors `upstream/master`. Sync procedure: [`docs/reference/upstream-sync.md`](docs/reference/upstream-sync.md) ([ADR 0001](docs/adr/0001-fork-branch-model.md)).
 - Overrides: docs.changelog — sshdr changes go to `CHANGELOG.sshdr.md`; `CHANGELOG.md` is upstream herdr's ([ADR 0002](docs/adr/0002-docs-layout-coexists-with-upstream.md)).
 - Overrides: docs.language — working records and `docs/reference/` may be written in Traditional Chinese ([ADR 0010](docs/adr/0010-working-records-may-be-in-traditional-chinese.md)).
+- Overrides: docs.tmp — `docs/tmp/` is swept at each Upstream sync, not monthly: syncs are when scratch goes stale.
 - The sshdr owner is not a herdr maintainer: skip herdr's Maintainer Workflow, Local Can Machine Workflow, and Release Channels; follow the External contributor guardrail for anything sent to `herdrdev/herdr`.
 - Working records go in `docs/spec/`, `docs/plan/`, `docs/debug/`, or `docs/audit/` as [`CONTEXT.md`](CONTEXT.md) describes — not `.local/prd/` (overrides herdr `## Docs`).
 - Open work lives in [`docs/plan/BACKLOG.md`](docs/plan/BACKLOG.md).

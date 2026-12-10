@@ -11,6 +11,7 @@ Changes made in sshdr on top of herdr. Upstream herdr changes are in `CHANGELOG.
   repo` with the fork rules and `Overrides:` lines for `docs.changelog` (ADR 0002) and
   `docs.language` (ADR 0010)); the `# herdr` part stays byte-identical (ADR 0012); `CLAUDE.md`
   is `@AGENTS.md`.
+- docs: `Overrides: docs.tmp` keeps the `docs/tmp/` sweep at each Upstream sync (repo-guides 4.1.0 sets monthly for repos without releases).
 
 ### 2026-11-20
 
