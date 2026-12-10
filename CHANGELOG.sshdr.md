@@ -4,6 +4,14 @@ Changes made in sshdr on top of herdr. Upstream herdr changes are in `CHANGELOG.
 
 ## [Unreleased]
 
+### 2026-12-10
+
+- docs: adopt repo-guides 4.0.0, replacing the frozen repo-docs: `Guide: repo-guides 4.0.0` in
+  `CONTEXT.md`; the sshdr part of `AGENTS.md` becomes the v6 index (pinned MUST rules, `## This
+  repo` with the fork rules and `Overrides:` lines for `docs.changelog` (ADR 0002) and
+  `docs.language` (ADR 0010)); the `# herdr` part stays byte-identical (ADR 0012); `CLAUDE.md`
+  is `@AGENTS.md`.
+
 ### 2026-11-20
 
 - docs: align with repo-docs rules (profile, status lines, indexes): `Profile: dev` in

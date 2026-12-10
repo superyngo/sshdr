@@ -1,22 +1,36 @@
-# sshdr fork
+<!-- repo-guides template instructions v6 @4.0.0 -->
+# AGENTS — sshdr
 
-This repository is sshdr, a fork of herdr. These fork rules take precedence over the herdr
-sections below.
+Start at [CONTEXT.md](CONTEXT.md). Guide: repo-guides 4.0.0, Profile: dev.
+Follow the conduct of that profile (`repo-guides` skill, references/profiles/dev.md).
+User-level instructions win a contradiction with this file, except for `conduct.no-destroy`,
+`conduct.no-secrets`, `conduct.backup-outside-git`, and `ops.remote-gate`: there the stricter applies.
 
-- Documentation entry point: [`CONTEXT.md`](CONTEXT.md). Vocabulary:
-  [`docs/reference/glossary.md`](docs/reference/glossary.md).
-- `main` is the Mainline and default branch; `master` only mirrors `upstream/master`. Sync
-  procedure: [`docs/reference/upstream-sync.md`](docs/reference/upstream-sync.md).
-- Record sshdr changes in `CHANGELOG.sshdr.md`; never edit root `CHANGELOG.md`.
-- The sshdr owner is not a herdr maintainer: skip Maintainer Workflow, Local Can Machine Workflow,
-  and Release Channels; follow the External contributor guardrail for anything sent to
-  `herdrdev/herdr`.
+## Pinned MUST rules
+
+- `conduct.record-now` — write findings, decisions, follow-ups to their file in the same turn.
+- `conduct.align-done` — state facts, unknowns, what done looks like and how it is checked; confirm understanding before execution (pure questions exempt).
+- `conduct.approve-change` — every change waits for explicit approval, except kinds listed under `## Authorized without asking`; an approved plan covers only its listed steps.
+- `conduct.scratch-not-evidence` — committed docs never cite gitignored scratch.
+- `conduct.no-destroy` — no permanent deletion unless the owner names it; trash or archive.
+- `conduct.verify-real` — claim done only after checking the real result, not an exit code.
+- `conduct.no-secrets` — no secret written or printed; never guess one; ask the owner.
+- `conduct.backup-outside-git` — back up anything git does not track before changing it.
+- `conduct.task-commit` — each task ends with its changelog entry, docs, and one commit before the next.
+- `conduct.service-inbox` — if the repo has or reads a service inbox, triage it at session start, before other work.
+- `dev.plan-before-code` — before writing code, present the plan (files, approach, checks) and wait for approval.
+- `dev.bugfix-report` — a bug fix starts with a diagnosis report that ends the turn and waits for approval; no fix is exempt.
+
+## This repo
+
+- sshdr is a fork of herdr. This index and these fork rules take precedence over the upstream herdr guidance in the `# herdr` part below, which is kept verbatim because `AGENTS.md` is shared with Upstream ([ADR 0012](docs/adr/0012-agents-keeps-upstream-herdr-guidance-verbatim.md)).
+- Vocabulary: [`docs/reference/glossary.md`](docs/reference/glossary.md).
+- `main` is the Mainline and default branch; `master` only mirrors `upstream/master`. Sync procedure: [`docs/reference/upstream-sync.md`](docs/reference/upstream-sync.md) ([ADR 0001](docs/adr/0001-fork-branch-model.md)).
+- Overrides: docs.changelog — sshdr changes go to `CHANGELOG.sshdr.md`; `CHANGELOG.md` is upstream herdr's ([ADR 0002](docs/adr/0002-docs-layout-coexists-with-upstream.md)).
+- Overrides: docs.language — working records and `docs/reference/` may be written in Traditional Chinese ([ADR 0010](docs/adr/0010-working-records-may-be-in-traditional-chinese.md)).
+- The sshdr owner is not a herdr maintainer: skip herdr's Maintainer Workflow, Local Can Machine Workflow, and Release Channels; follow the External contributor guardrail for anything sent to `herdrdev/herdr`.
+- Working records go in `docs/spec/`, `docs/plan/`, `docs/debug/`, or `docs/audit/` as [`CONTEXT.md`](CONTEXT.md) describes — not `.local/prd/` (overrides herdr `## Docs`).
 - Open work lives in [`docs/plan/BACKLOG.md`](docs/plan/BACKLOG.md).
-- Specs, plans, and other working records go in `docs/spec/`, `docs/plan/`, `docs/debug/`, or
-  `docs/audit/` as `CONTEXT.md` describes — not `.local/prd/` (overrides herdr `## Docs`).
-- A choice still expected to change (for example how the **Desktop** maps herdr objects) is a
-  line in `docs/reference/` or a BACKLOG Watching row; write an ADR only once a persisted
-  format or contract locks it in.
 
 # herdr
 
