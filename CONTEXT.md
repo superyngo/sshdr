@@ -6,8 +6,9 @@ Entry point for all sshdr documentation. sshdr is a fork of herdr (see
 stay where Upstream put them ([ADR 0002](docs/adr/0002-docs-layout-coexists-with-upstream.md)).
 sshdr changes are recorded in [`CHANGELOG.sshdr.md`](CHANGELOG.sshdr.md).
 
-Guide: repo-guides 4.1.0
+Guide: repo-guides 5.0.0
 Profile: dev
+VCS: git
 
 | Folder | Holds | Canonical? | Lifecycle |
 |---|---|---|---|
