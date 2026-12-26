@@ -6,6 +6,7 @@ Changes made in sshdr on top of herdr. Upstream herdr changes are in `CHANGELOG.
 
 ### 2026-12-26
 
+- docs: update to repo-guides 5.7.1 (version stamps only; `docs.rewrite-compare` and `docs.adapted-source` apply to later changes)
 - docs: the entries of 2026-12-11 to 2026-12-25 move here from `CHANGELOG.md`, which is upstream's text again (ADR 0002)
 - docs: update to repo-guides 5.6.1 (instructions v9): facts about the host or another repo are found through the host index
 
