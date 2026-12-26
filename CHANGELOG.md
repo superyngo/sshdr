@@ -1,23 +1,6 @@
 # Changelog
 
-## [Unreleased]
-
-### 2026-12-25
-
-- docs: re-pin to repo-guides 5.4.0 (instructions v8): the `conduct.approve-change` pin exempts the in-repo records `conduct.record-now` requires; no new MUST, no hunk skipped
-
-### 2026-12-17
-
-- docs: re-pin to repo-guides 5.2.0 (5.1.2 nest-only, 5.1.3 work-only, 5.2.0 new SHOULDs conduct.sync-on-touch/conduct.backup-ledger — none apply here, no new MUST, no template change)
-
-### 2026-12-16
-
-- docs: re-pin to repo-guides 5.1.1 (5.1.0 new SHOULDs docs.backlog-archive/docs.changelog-window/docs.summary-line; 5.1.1 a procedure wording fix): no new MUST, instructions stays v7; BACKLOG Done has 20 rows (>10, docs.backlog-archive due, not split); repo cuts releases so changelog-window n/a
-- docs: `docs.backlog-archive` applied — BACKLOG Done kept its 10 most recent rows (ranked by each row's closing commit date); the other 10 moved verbatim, order kept, to [docs/plan/BACKLOG-done.md](docs/plan/BACKLOG-done.md); `docs/plan/README.md` now names it
-
-### 2026-12-11
-
-- docs: re-pin to repo-guides 5.0.0 (instructions v7; 5.0.0 changes only the work profile): CONTEXT gains `VCS: git`; changelog heading converted to `## [Unreleased]`. Skipped instructions v7 hunks: H1 (work MUST rules in the precedence line), H2/H3 (`VCS: none` readings)
+## Unreleased
 
 ## [0.9.5] - 2026-10-14
 
