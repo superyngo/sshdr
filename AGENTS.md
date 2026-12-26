@@ -1,7 +1,7 @@
-<!-- repo-guides template instructions v8 @5.4.0 -->
+<!-- repo-guides template instructions v9 @5.6.1 -->
 # AGENTS — sshdr
 
-Start at [CONTEXT.md](CONTEXT.md). Guide: repo-guides 5.4.0, Profile: dev.
+Start at [CONTEXT.md](CONTEXT.md). Guide: repo-guides 5.6.1, Profile: dev.
 Follow the conduct of that profile (`repo-guides` skill, references/profiles/dev.md).
 User-level instructions win a contradiction with this file, except for `conduct.no-destroy`,
 `conduct.no-secrets`, `conduct.backup-outside-git`, and `ops.remote-gate`: there the stricter applies.
@@ -23,6 +23,7 @@ User-level instructions win a contradiction with this file, except for `conduct.
 
 ## This repo
 
+- Host or cross-repo facts this repo lacks: `~/.config/repo-guides/index.md`, if it exists (`docs.host-index`).
 - sshdr is a fork of herdr. This index and these fork rules take precedence over the upstream herdr guidance in the `# herdr` part below, which is kept verbatim because `AGENTS.md` is shared with Upstream ([ADR 0012](docs/adr/0012-agents-keeps-upstream-herdr-guidance-verbatim.md)).
 - Vocabulary: [`docs/reference/glossary.md`](docs/reference/glossary.md).
 - `main` is the Mainline and default branch; `master` only mirrors `upstream/master`. Sync procedure: [`docs/reference/upstream-sync.md`](docs/reference/upstream-sync.md) ([ADR 0001](docs/adr/0001-fork-branch-model.md)).

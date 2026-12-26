@@ -4,6 +4,10 @@ Changes made in sshdr on top of herdr. Upstream herdr changes are in `CHANGELOG.
 
 ## [Unreleased]
 
+### 2026-12-26
+
+- docs: update to repo-guides 5.6.1 (instructions v9): facts about the host or another repo are found through the host index
+
 ### 2026-12-10
 
 - docs: adopt repo-guides 4.0.0, replacing the frozen repo-docs: `Guide: repo-guides 4.0.0` in
